@@ -1,0 +1,15 @@
+# Secrets — never commit these
+.env
+credentials.json
+
+# Local database (contains scraped personal contact info)
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
